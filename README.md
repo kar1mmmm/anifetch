@@ -35,9 +35,4 @@ yang dihentikan per 1 Oktober 2026. Gratis dan tidak memerlukan API key.
 Jika sumber (MyAnimeList) sedang gangguan, data cache tetap ditampilkan
 dengan penanda khusus.
 
-## Roadmap
 
-- [x] **Tahap 1** — Pencarian anime berdasarkan judul.
-- [ ] **Tahap 2** — `top`, `season`, `info <id>`, `random`, pagination.
-- [ ] **Tahap 3** — Watchlist pribadi (watching / completed / plan-to-watch) dengan rating sendiri.
-- [ ] **Tahap 4** — Rekomendasi, perbandingan dua anime, cache, mode interaktif, filter.
