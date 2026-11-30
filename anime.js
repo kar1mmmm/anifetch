@@ -1,9 +1,3 @@
-#!/usr/bin/env node
-// AniFetch — CLI untuk mencari dan menjelajahi anime.
-// Tahap 1: pencarian anime berdasarkan judul.
-// Data: jikan-edge (https://jikan.lucashdo.com) — pengganti Jikan API yang
-// dihentikan 1 Oktober 2026. Gratis, tanpa API key.
-
 const readline = require('readline');
 
 const C = {
@@ -33,7 +27,6 @@ async function cariAnime(query) {
   return { hasil: json.data || [], stale: !!(json.meta && json.meta.stale) };
 }
 
-// Membungkus teks panjang ke bawah; baris lanjutan menjorok sejajar label.
 function bungkusTeks(teks, label) {
   const lebar = (process.stdout.columns || 80) - 2;
   const indent = ' '.repeat(10); // selebar "Sinopsis : "
