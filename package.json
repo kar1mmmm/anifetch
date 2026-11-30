@@ -1,0 +1,23 @@
+{
+  "name": "anifetch",
+  "version": "2.0.0",
+  "description": "CLI sederhana tanpa dependensi untuk mencari dan menjelajahi anime langsung dari terminal.",
+  "main": "anime.js",
+  "bin": {
+    "anifetch": "./anime.js"
+  },
+  "scripts": {
+    "start": "node anime.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "anime",
+    "cli",
+    "myanimelist",
+    "jikan",
+    "terminal"
+  ],
+  "license": "MIT"
+}
